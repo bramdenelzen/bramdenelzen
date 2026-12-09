@@ -1,38 +1,18 @@
-# Hi, I'm Bram den Elzen
+# Bram den Elzen
 
-### Full Stack Developer & Informatics Student
+Informatics student at Avans University of Applied Sciences and freelance web developer from 's-Hertogenbosch, the Netherlands.
 
-I am a Freelance Full Stack Developer and Informatics student at **Avans University**, blending technical precision with creative problem-solving. Transitioning from a background in **Studio Engineering**, I bring a disciplined, detail-oriented approach to software architecture and digital product building.
+Next to my studies I build and maintain production websites for small businesses: from design handoff to CMS, hosting and updates after launch. Before software I studied studio engineering.
 
-My focus lies in modern web ecosystems, leveraging tools like **Next.js**, **GSAP**, and **PayloadCMS** to create scalable, high-performance applications.
+### What I work on
+- Agentic engineering: building with AI coding agents and finding where they actually improve my workflow
+- Websites and web apps with Next.js and TypeScript
+- Headless CMS integrations (Payload, Hygraph)
+- Animation with GSAP
+- Interested in backend and software architecture
 
----
+### Stack
+TypeScript · C# · Next.js · Vue · Tailwind CSS · GSAP · Payload CMS · Hygraph · shadcn/ui
 
-## Tech Stack
-
-<div align="start">
-
-**Languages & Frameworks**
-
-[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/docs/)
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/docs)
-[![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)](https://vuejs.org/guide/introduction.html)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/docs)
-[![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white)](https://gsap.com/docs/v3/)
-
-<br>
-
-**Tools & CMS**
-
-[![Payload CMS](https://img.shields.io/badge/Payload_CMS-000000?style=for-the-badge&logo=payload&logoColor=white)](https://payloadcms.com/docs)
-[![ShadCn](https://img.shields.io/badge/ShadCn-000000?style=for-the-badge&logo=shadcnui&logoColor=white)](https://ui.shadcn.com/docs)
-
-</div>
-
----
-
-## Connect with Me
-
-- **Portfolio**: [bramdenelzen.nl](https://www.bramdenelzen.nl)
-- **LinkedIn**: [Bram den Elzen](https://www.linkedin.com/in/bram-den-elzen-91771a201/)
-- **Contact**: [Get in touch via my website](https://www.bramdenelzen.nl)
+### Contact
+[bramdenelzen.nl](https://bramdenelzen.nl) · [LinkedIn](https://www.linkedin.com/in/bram-den-elzen-91771a201)
