@@ -1,6 +1,6 @@
 # Bram den Elzen
 
-Informatics student at Avans University of Applied Sciences and freelance web developer from 's-Hertogenbosch, the Netherlands.
+Informatics student at Avans University of Applied Sciences and freelance web developer from the Netherlands.
 
 Next to my studies I build and maintain production websites for small businesses: from design handoff to CMS, hosting and updates after launch. Before software I studied studio engineering.
 
